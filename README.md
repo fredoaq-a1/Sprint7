@@ -31,22 +31,6 @@ Users can:
 
 ---
 
-## 📂 Project Structure
-
-```
-Vehicle-Market-Explorer/
-│
-├── notebooks/
-│   ├── app.py
-│   └── vehicles_us.csv
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
----
-
 ## 📈 Features
 
 - Interactive dashboard
